@@ -41,7 +41,9 @@ WatchMe/│
 │   │    ├── navigation/
 │   │    ├── providers/
 │   │    ├── theme/
-│   │    └── store/
+│   │    └── config/
+|   |    └── store/
+|   |     
 │   │
 │   ├── screens/
 │   │    ├── Home/
@@ -53,13 +55,16 @@ WatchMe/│
 │   │    ├── Button/
 │   │    ├── Card/
 │   │    ├── Avatar/
+|   |    |── common/
 │   │    └── Typography/
 │   │
 │   ├── services/
 │   │    ├── audio/
 │   │    ├── database/
+│   │    ├── overlay/
 │   │    ├── permissions/
 │   │    └── accessibility/
+│   │    └── analytics/
 │   │
 │   ├── hooks/
 │   ├── utils/
@@ -67,10 +72,12 @@ WatchMe/│
 │   ├── assets/
 │   │    ├── images/
 │   │    ├── sounds/
+│   │    ├── sounds/
 │   │    └── fonts/
 │   │
 │   └── types/
-│
+│   └── native/
+├── App.tsx
 └── package.json
 ```
 
